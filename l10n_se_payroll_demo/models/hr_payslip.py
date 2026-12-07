@@ -177,8 +177,40 @@ class HrPayslip(models.Model):
             else:
                 contract = Contract.create(vals)
             self._payroll_demo_set_benefits(contract, data, company)
+            self._payroll_demo_fix_calendar_hours(contract, data, company)
             by_employee[data['employee']] = contract
         return by_employee
+
+    @api.model
+    def _payroll_demo_fix_calendar_hours(self, contract, data, company):
+        """Give the contract's ACTUAL calendar its full-time hours.
+
+        hr_employee_calendar_planning (OCA) replaces the calendar we set
+        with an auto-generated one per employee -- "Auto generated calendar
+        for employee X", auto_generate=True. That copy starts with
+        stored_full_time_required_hours = 0.0, and full_time_required_hours
+        is computed from it (store=False). The salary rules divide by it::
+
+            va = (full_time_required_hours * work_time_rate) / 100.0
+            result = (effective_wage * 12) / (52 * va)   # ZeroDivisionError
+
+        So the hours must be written on the calendar the contract ends up
+        with, not on the one we tried to set.
+        """
+        calendar = contract.resource_calendar_id
+        if not calendar:
+            return
+        hours = {'standard': 40, 'part_time_80': 32, 'part_time_75': 30,
+                 'part_time_66': 26.4, 'part_time_73': 29.2}
+        wanted = hours.get(data.get('calendar', 'standard'), 40)
+        field = 'stored_full_time_required_hours'
+        if field not in calendar._fields:
+            field = 'full_time_required_hours'
+        if not calendar[field]:
+            calendar.sudo().write({field: wanted})
+            _logger.info(
+                'payroll_demo: set %s=%s on calendar %s (%s)',
+                field, wanted, calendar.id, calendar.name)
 
     @api.model
     def _payroll_demo_calendar(self, code):
@@ -248,27 +280,55 @@ class HrPayslip(models.Model):
     def _payroll_demo_set_benefits(self, contract, data, company):
         """Put the contract's benefits in place (company car etc).
 
-        Benefits are hr.contract.benefit rows, one per month with its own
-        value — Tiichri's car benefit changes mid-year.
+        Two models claim this ground and only one is installed at a time:
+
+        * ``hr.contract.benefit`` (l10n_se_hr_payroll_benefits) with the
+          fields name/desc/value
+        * ``hr.benefit`` (hr_contract_compben) with
+          name/description/monthly_value
+
+        Both are auto_install and they collide on the same concept. The
+        demo cannot know which one won, so ask the registry and write the
+        field names that model actually has.
         """
-        Benefit = self.env['hr.contract.benefit']
         wanted = data.get('benefits') or []
         if not wanted:
             return
-        Benefit.search([('contract_id', '=', contract.id)]).unlink()
-        for entry in wanted:
-            benefit_type = self.env.ref(entry['name'], raise_if_not_found=False)
-            if not benefit_type:
-                _logger.warning('payroll_demo: benefit type %s missing',
-                                entry['name'])
-                continue
-            Benefit.create({
-                'contract_id': contract.id,
-                'name': benefit_type.id,
-                'desc': entry.get('desc') or benefit_type.desc,
-                'value': entry['value'],
-                'date_start': contract.date_start,
-            })
+
+        if 'hr.contract.benefit' in self.env:
+            Benefit = self.env['hr.contract.benefit']
+            Benefit.search([('contract_id', '=', contract.id)]).unlink()
+            for entry in wanted:
+                benefit_type = self.env.ref(entry['name'],
+                                            raise_if_not_found=False)
+                if not benefit_type:
+                    _logger.warning(
+                        'payroll_demo: benefit type %s missing', entry['name'])
+                    continue
+                Benefit.create({
+                    'contract_id': contract.id,
+                    'name': benefit_type.id,
+                    'desc': entry.get('desc') or benefit_type.desc,
+                    'value': entry['value'],
+                    'date_start': contract.date_start,
+                })
+            return
+
+        if 'hr.benefit' in self.env:
+            Benefit = self.env['hr.benefit']
+            Benefit.search([('contract_id', '=', contract.id)]).unlink()
+            for entry in wanted:
+                Benefit.create({
+                    'contract_id': contract.id,
+                    'name': entry.get('desc') or entry['name'],
+                    'description': entry.get('desc') or '',
+                    'monthly_value': entry['value'],
+                })
+            return
+
+        _logger.warning(
+            'payroll_demo: no benefit model installed, skipping %d benefits',
+            len(wanted))
 
     # hr_holidays' own leave types are deactivated by l10n_se_hr_holidays
     # (data/hr_holidays_override.xml) because they collide with the Swedish

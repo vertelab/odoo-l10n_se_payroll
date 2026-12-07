@@ -21,7 +21,7 @@
 
 {
     'name': 'l10n_se_payroll: (Swedish Payroll)',
-    'version': '1.0',
+    'version': '18.0.1.0.1',
     # Version ledger: XX.0 = Odoo version. 1 = Major. Non regressionable code. 2 = Minor. New features that are regressionable. 3 = Bug fixes
     'summary': 'Swedish Payroll Rules.',
     'category': 'Payroll Localization',
