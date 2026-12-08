@@ -3,14 +3,14 @@
  "kind": "combined",
  "note": "frozen result; requires both demo sources loaded",
  "balance_sheet": {
-  "assets": -6429822.0,
-  "liabilities": 878955.76,
-  "equity": 0
+  "assets": -44450526.68,
+  "liabilities": 2649815.12,
+  "equity": 9206621.72
  },
  "profit_and_loss": {
-  "income": 0,
-  "expense": 7308777.76,
-  "result": -7308777.76
+  "income": 114069332.85,
+  "expense": 47486286.44,
+  "result": 66583046.41
  },
- "wage_liability": -6429822.0
+ "wage_liability": 45444190.2
 }
