@@ -42,6 +42,6 @@ Swedish Payslip additions for Benefits
         'views/hr_benefit_views.xml',
         'views/benefit_budget_report_views.xml',
     ],
-    'auto_install': True,
+    'auto_install': False,
     'installable': True,
 }
