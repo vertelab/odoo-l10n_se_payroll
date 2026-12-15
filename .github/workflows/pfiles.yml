@@ -1,0 +1,13 @@
+name: pfiles
+
+# Delad grind för versionsagnostisk kod (p-filer). Se /skill:odoo-pfiles.
+# Skripten hämtas från vertelab/pfiles-ci@v6, inte kopierade hit.
+
+on:
+  push:
+    branches: ['*.0', 'ci/**', 'pfiles/**']
+  pull_request:
+
+jobs:
+  pfiles:
+    uses: vertelab/pfiles-ci/.github/workflows/pfiles.yml@v6
