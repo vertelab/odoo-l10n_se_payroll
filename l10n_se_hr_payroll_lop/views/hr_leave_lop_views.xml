@@ -83,7 +83,7 @@
     <!-- Menu Item -->
     <menuitem id="hr_leave_lop_menu"
               action="hr_leave_lop_action"
-              parent="payroll.menu_payroll_configuration"
+              parent="payroll.payroll_menu_configuration"
               name="LOP Rules"
               sequence="30"/>
 </odoo>
