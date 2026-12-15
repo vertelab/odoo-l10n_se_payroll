@@ -95,7 +95,12 @@ def account_facit(env, year, quarter):
     comp = company(env)
     start, end = bounds(year, quarter)
     env.cr.execute("""
-        SELECT aa.code_store->>'3' AS code,
+        -- code_store is keyed by chart template: se_K2 uses '4', se uses
+        -- '1'. Reading only '3' gave NULL labels on this database, so every
+        -- account collapsed into the '?' bucket. Pick the first key the
+        -- account actually has, so the facit works in any chart.
+        SELECT coalesce(aa.code_store->>'4', aa.code_store->>'3',
+                        aa.code_store->>'1') AS code,
                sum(aml.balance)::numeric(14,2) AS balance
           FROM account_move_line aml
           JOIN account_move am ON am.id = aml.move_id
@@ -135,6 +140,34 @@ def account_facit(env, year, quarter):
     """, (comp.id, end))
     open_items = {row[0]: float(row[1]) for row in env.cr.fetchall()}
 
+    # Purchases and stock (l10n-se-demo-account-metadata). The stock value is
+    # the signed sum of the stock moves against 1450, which is what the
+    # stock report must match; the unmatched figures say how much of the
+    # stock journal could not be linked to an article.
+    env.cr.execute("""
+        SELECT count(*), coalesce(sum(amount_untaxed), 0)::numeric(14,2)
+          FROM purchase_order
+         WHERE company_id = %s AND date_order >= %s AND date_order < %s
+    """, (comp.id, start, end))
+    po_count, po_untaxed = env.cr.fetchone()
+
+    env.cr.execute("""
+        SELECT coalesce(sum(sm.product_uom_qty * coalesce((pp.standard_price->>'1')::numeric, 0)), 0)::numeric(14,2)
+          FROM stock_move sm
+          JOIN product_product pp ON pp.id = sm.product_id
+          JOIN stock_location sl ON sl.id = sm.location_dest_id
+         WHERE sm.company_id = %s AND sl.usage = 'internal'
+    """, (comp.id,))
+    stock_in = env.cr.fetchone()[0]
+    env.cr.execute("""
+        SELECT coalesce(sum(sm.product_uom_qty * coalesce((pp.standard_price->>'1')::numeric, 0)), 0)::numeric(14,2)
+          FROM stock_move sm
+          JOIN product_product pp ON pp.id = sm.product_id
+          JOIN stock_location sl ON sl.id = sm.location_id
+         WHERE sm.company_id = %s AND sl.usage = 'internal'
+    """, (comp.id,))
+    stock_out = env.cr.fetchone()[0]
+
     return {
         'quarter': f'{year}Q{quarter}',
         'kind': 'account',
@@ -144,6 +177,14 @@ def account_facit(env, year, quarter):
         'open_items': {
             'receivable': round(open_items.get('asset_receivable', 0.0), 2),
             'payable': round(open_items.get('liability_payable', 0.0), 2),
+        },
+        'purchases': {
+            'orders': po_count,
+            'amount_untaxed': float(po_untaxed),
+        },
+        'stock': {
+            'value': float(stock_in - stock_out),
+            'ledger_1450': round(saldobalans.get('1450', 0.0), 2),
         },
     }
 
