@@ -101,7 +101,7 @@ class HrBenefitBudgetGenerate(models.TransientModel):
         employees = self.env['hr.employee'].search(domain)
         if self.filter_benefit_id:
             employees = employees.filtered(
-                lambda e: e.contract_id.benefit_ids.filtered(
+                lambda e: e.contract_id.contract_benefit_ids.filtered(
                     lambda b: b.name == self.filter_benefit_id))
         self.employee_ids = [(6, 0, employees.ids)]
 

@@ -39,7 +39,7 @@
     <!-- Menu Item -->
     <menuitem id="menu_bonus_reasons"
               name="Bonus Reasons"
-              parent="payroll.menu_payroll_configuration"
+              parent="payroll.payroll_menu_configuration"
               action="bonus_reason_action"
               sequence="20"/>
 </odoo>

@@ -334,6 +334,11 @@ else:
             <field name="amount_python_compute">
 #ML/(3.5*VA)
 va = (contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate) / 100.0
+# A calendar without hours (archived, or auto-generated and never
+# filled) makes va zero and the division below raise. Fall back to
+# a full working week instead of crashing the payslip.
+if not va:
+    va = 40.0
 effective_wage = contract.get_effective_wage(payslip)
 
 if va &gt; 0:
@@ -420,9 +425,14 @@ effective_wage = contract.get_effective_wage(payslip)
 
 if contract.struct_id.code in ['tj_tim', 'arb_tim', 'arb_tim_vt']:
     result = round(effective_wage * 0.8 * -1, 2)
-    result_qty = (contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate / 100.0) * 0.2 * contract.qualifying_count(payslip)
+    result_qty = ((contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate / 100.0) or 40.0) * 0.2 * contract.qualifying_count(payslip)
 else:
     va = (contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate) / 100.0
+    # A calendar without hours (archived, or auto-generated and never
+    # filled) makes va zero and the division below raise. Fall back to
+    # a full working week instead of crashing the payslip.
+    if not va:
+        va = 40.0
 
     result = round(((effective_wage * 12) / (52 * va)) * 0.8 * -1, 2)
     
@@ -448,6 +458,11 @@ result = contract.struct_id.code in ['tj_man', 'arb_man'] and contract.get_sick_
 # (ML*12)/(52*VA)
 effective_wage = contract.get_effective_wage(payslip)
 va = (contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate) / 100.0
+# A calendar without hours (archived, or auto-generated and never
+# filled) makes va zero and the division below raise. Fall back to
+# a full working week instead of crashing the payslip.
+if not va:
+    va = 40.0
 
 sick_data = contract.get_sick_pay_data(payslip)
 result_qty = sick_data['hours_1_14']
@@ -536,6 +551,11 @@ result = contract.get_sick_pay_data(payslip)['hours_1_14'] &gt; 0
 # (ML*12*0.8)/(52*VA)
 effective_wage = contract.get_effective_wage(payslip)
 va = (contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate) / 100.0
+# A calendar without hours (archived, or auto-generated and never
+# filled) makes va zero and the division below raise. Fall back to
+# a full working week instead of crashing the payslip.
+if not va:
+    va = 40.0
 sick_data = contract.get_sick_pay_data(payslip)
 
 result_qty = sick_data['hours_1_14']
@@ -582,6 +602,11 @@ else:
             <field name="amount_python_compute">
 effective_wage = contract.get_effective_wage(payslip)
 va = (contract.resource_calendar_id.full_time_required_hours * contract.resource_calendar_id.work_time_rate) / 100.0
+# A calendar without hours (archived, or auto-generated and never
+# filled) makes va zero and the division below raise. Fall back to
+# a full working week instead of crashing the payslip.
+if not va:
+    va = 40.0
 
 result_qty = worked_days.dict.get('vab').number_of_hours if worked_days.dict.get('vab') else 0.0
 
