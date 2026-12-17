@@ -79,9 +79,14 @@
                 </div>
             </xpath>
 
+            <!-- #if VERSION >= "19.0" -->
+            <!-- OCA/payroll 18.0 added the chatter to the batch form in
+                 5090c2f8 (2026-09-17); the 19.0 base view still has none.
+                 Keep the chatter here until the base view owns it. -->
             <xpath expr="//sheet" position="after">
                 <chatter/>
             </xpath>
+            <!-- #endif -->
 
             <xpath expr="//group[@name='other']" position="after">
                 <group string="Löneöversikt">

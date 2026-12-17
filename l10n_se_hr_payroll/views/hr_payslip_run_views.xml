@@ -79,9 +79,6 @@
                 </div>
             </xpath>
 
-            <xpath expr="//sheet" position="after">
-                <chatter/>
-            </xpath>
 
             <xpath expr="//group[@name='other']" position="after">
                 <group string="Löneöversikt">
