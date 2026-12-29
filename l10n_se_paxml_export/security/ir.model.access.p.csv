@@ -1,0 +1,7 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_l10n_se_paxml_salary_rule_map,PAXml lönartskoppling,l10n_se_paxml_export.model_l10n_se_paxml_salary_rule_map,payroll.group_payroll_user,1,0,0,0
+access_l10n_se_paxml_salary_rule_map_manager,PAXml lönartskoppling (hantera),l10n_se_paxml_export.model_l10n_se_paxml_salary_rule_map,payroll.group_payroll_manager,1,1,1,1
+access_l10n_se_paxml_work_entry_type_map,PAXml tidkodskoppling,l10n_se_paxml_export.model_l10n_se_paxml_work_entry_type_map,payroll.group_payroll_user,1,0,0,0
+access_l10n_se_paxml_work_entry_type_map_manager,PAXml tidkodskoppling (hantera),l10n_se_paxml_export.model_l10n_se_paxml_work_entry_type_map,payroll.group_payroll_manager,1,1,1,1
+access_l10n_se_paxml_export,PAXml-export,l10n_se_paxml_export.model_l10n_se_paxml_export,payroll.group_payroll_user,1,1,1,0
+access_l10n_se_paxml_export_manager,PAXml-export (hantera),l10n_se_paxml_export.model_l10n_se_paxml_export,payroll.group_payroll_manager,1,1,1,1

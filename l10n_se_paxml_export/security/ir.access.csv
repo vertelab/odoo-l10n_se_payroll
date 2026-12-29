@@ -1,0 +1,7 @@
+id,name,model_id,group_id/id,operation,domain
+access_l10n_se_paxml_salary_rule_map,PAXml lönartskoppling,l10n.se.paxml.salary.rule.map,payroll.group_payroll_user,r,
+access_l10n_se_paxml_salary_rule_map_manager,PAXml lönartskoppling (hantera),l10n.se.paxml.salary.rule.map,payroll.group_payroll_manager,crud,
+access_l10n_se_paxml_work_entry_type_map,PAXml tidkodskoppling,l10n.se.paxml.work.entry.type.map,payroll.group_payroll_user,r,
+access_l10n_se_paxml_work_entry_type_map_manager,PAXml tidkodskoppling (hantera),l10n.se.paxml.work.entry.type.map,payroll.group_payroll_manager,crud,
+access_l10n_se_paxml_export,PAXml-export,l10n.se.paxml.export,payroll.group_payroll_user,cru,
+access_l10n_se_paxml_export_manager,PAXml-export (hantera),l10n.se.paxml.export,payroll.group_payroll_manager,crud,

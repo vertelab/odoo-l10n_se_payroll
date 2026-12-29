@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!-- Exportloggen -->
+    <record id="l10n_se_paxml_export_view_list" model="ir.ui.view">
+        <field name="name">l10n_se.paxml.export.list</field>
+        <field name="model">l10n_se.paxml.export</field>
+        <field name="arch" type="xml">
+            <list>
+                <field name="name"/>
+                <field name="payslip_run_id"/>
+                <field name="date_from"/>
+                <field name="date_to"/>
+                <field name="filename"/>
+                <field name="state"/>
+                <field name="create_date"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="l10n_se_paxml_export_view_form" model="ir.ui.view">
+        <field name="name">l10n_se.paxml.export.form</field>
+        <field name="model">l10n_se.paxml.export</field>
+        <field name="arch" type="xml">
+            <form create="false" edit="false">
+                <header>
+                    <button name="action_download" string="Ladda ner filen"
+                            type="object" class="oe_highlight"
+                            invisible="not attachment_id"/>
+                </header>
+                <sheet>
+                    <div class="oe_title">
+                        <h1><field name="name" readonly="1"/></h1>
+                    </div>
+                    <group>
+                        <group>
+                            <field name="company_id"/>
+                            <field name="payslip_run_id"/>
+                            <field name="date_from"/>
+                            <field name="date_to"/>
+                            <field name="state"/>
+                        </group>
+                        <group>
+                            <field name="filename"/>
+                            <field name="sha256"/>
+                            <field name="attachment_id"/>
+                            <field name="create_uid"/>
+                            <field name="create_date"/>
+                        </group>
+                    </group>
+                    <group string="Ej mappade lönearter">
+                        <field name="unmapped_rule_codes" nolabel="1"/>
+                        <field name="missing_persnr_ids" nolabel="1"/>
+                    </group>
+                    <group string="Varningar">
+                        <field name="warning_text" nolabel="1"/>
+                    </group>
+                    <group string="Anställda">
+                        <field name="employee_ids" nolabel="1"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="l10n_se_paxml_export_view_search" model="ir.ui.view">
+        <field name="name">l10n_se.paxml.export.search</field>
+        <field name="model">l10n_se.paxml.export</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="payslip_run_id"/>
+                <field name="filename"/>
+                <filter name="done" string="Klara" domain="[('state', '=', 'done')]"/>
+                <filter name="error" string="Fel" domain="[('state', '=', 'error')]"/>
+                <group expand="0" string="Gruppera på">
+                    <filter name="group_run" string="Lönekörning"
+                            context="{'group_by': 'payslip_run_id'}"/>
+                    <filter name="group_date" string="Period från"
+                            context="{'group_by': 'date_from:month'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_l10n_se_paxml_export" model="ir.actions.act_window">
+        <field name="name">PAXml-exporter</field>
+        <field name="res_model">l10n_se.paxml.export</field>
+        <field name="view_mode">list,form</field>
+        <field name="search_view_id" ref="l10n_se_paxml_export_view_search"/>
+    </record>
+
+    <!-- Knapp på lönekörningen -->
+    <record id="hr_payslip_run_view_form_paxml" model="ir.ui.view">
+        <field name="name">hr.payslip.run.form.paxml</field>
+        <field name="model">hr.payslip.run</field>
+        <field name="inherit_id" ref="payroll.hr_payslip_run_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//header" position="inside">
+                <button name="%(action_l10n_se_paxml_export_wizard)d"
+                        string="Exportera PAXml" type="action"
+                        invisible="state == 'draft'"/>
+            </xpath>
+        </field>
+    </record>
+
+    <menuitem id="menu_l10n_se_paxml_export"
+              name="PAXml-exporter"
+              parent="payroll.payroll_menu_root"
+              action="action_l10n_se_paxml_export"
+              sequence="95"/>
+</odoo>

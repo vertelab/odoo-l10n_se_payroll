@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <!--
+        Standardmappning lönart → PAXml-lönkod.
+
+        noupdate="1" med flit: raderna ägs av bolaget efter installation. En
+        kund som byter lönkod för "Månadslön" ska inte få sin ändring
+        överskriven av en uppgradering. Vill man återställa raderar man dem
+        och installerar om modulen.
+
+        Nyckeln är hr.salary.rule:s kod (gl, gl_tim, …) och den är unik per
+        bolag (sql_constraint salary_rule_company_uniq). Kodsynonymer som
+        saknas i en databas (t.ex. forman_carbru när l10n_se_hr_payroll_benefits
+        inte är installerad) hoppas över tyst — raden läggs bara till när
+        lönarten finns.
+    -->
+    <data noupdate="1">
+
+        <!-- Månadslön / timlön / daglön -->
+        <record id="paxml_map_lonart_gl" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Månadslön</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_gl"/>
+        </record>
+        <record id="paxml_map_lonart_gl_tim" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Timlön</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_gl_tim"/>
+        </record>
+        <record id="paxml_map_lonart_dl" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Daglön</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_dl"/>
+        </record>
+
+        <!-- Övertid och mertid -->
+        <record id="paxml_map_lonart_enkel_otid" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">ÖT1</field>
+            <field name="benamning">Enkel övertid</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_enkel_otid"/>
+        </record>
+        <record id="paxml_map_lonart_kval_otid" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">ÖT2</field>
+            <field name="benamning">Kvalificerad övertid</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_kval_otid"/>
+        </record>
+        <record id="paxml_map_lonart_mertid" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">MER</field>
+            <field name="benamning">Mertid</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_mertid"/>
+        </record>
+
+        <!-- Sjuklön och frånvarolönearter -->
+        <!-- SJK finns bara i tidkodTYPE — sjuklön som lönart skrivs som ARB -->
+        <record id="paxml_map_lonart_sjk_lon" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">ARB</field>
+            <field name="benamning">Sjuklön</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_sick_wage"/>
+        </record>
+        <record id="paxml_map_lonart_sjk_frnv" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Sjukfrånvaro</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_sick_leave"/>
+        </record>
+        <record id="paxml_map_lonart_vab_avg" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Vård av barn</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_vab"/>
+        </record>
+        <record id="paxml_map_lonart_f_ledighet" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Föräldraledighet</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_parental_leave"/>
+        </record>
+        <record id="paxml_map_lonart_tj_ledighet" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">TID</field>
+            <field name="benamning">Tjänstledighet</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_leave_of_absence"/>
+        </record>
+
+        <!-- Rese- och traktamentsersättning -->
+        <record id="paxml_map_lonart_res_vardag" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">RE1</field>
+            <field name="benamning">Restidsersättning vardag</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_restid_vardag"/>
+        </record>
+        <record id="paxml_map_lonart_res_helg" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">RE2</field>
+            <field name="benamning">Restidsersättning helg</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_restid_helg"/>
+        </record>
+        <record id="paxml_map_lonart_mil_fri" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">RE3</field>
+            <field name="benamning">Milersättning, skattefri</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_mil_fri"/>
+        </record>
+
+        <!-- Bonus och löneväxling -->
+        <record id="paxml_map_lonart_bonus" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">BONUS</field>
+            <field name="benamning">Bonus</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_bonus"/>
+        </record>
+        <record id="paxml_map_lonart_lon_vax" model="l10n_se.paxml.salary.rule.map">
+            <field name="lonkod">ARB</field>
+            <field name="benamning">Löneväxling</field>
+            <field name="salary_rule_id" ref="l10n_se_hr_payroll.hr_salary_rule_wage_exchange"/>
+        </record>
+
+        <!--
+            Summa- och systemrader mappas INTE: bl (bruttolön), nl
+            (nettolön), total_skatt, skatt_tabell, sa (arbetsgivaravgift),
+            *_grp och *_total är aggregationer. Lonkod är en sluten
+            enumeration i PAXml och en summa är ingen lönart.
+        -->
+
+        <!-- Tid- och frånvarotyp → tidkod -->
+        <record id="paxml_map_tid_sjk" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">SJK</field>
+            <field name="work_entry_type_id" ref="l10n_se_hr_payroll.work_entry_type_sick"/>
+        </record>
+        <record id="paxml_map_tid_vab" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">VAB</field>
+            <field name="work_entry_type_id" ref="l10n_se_hr_payroll.work_entry_type_vab"/>
+        </record>
+        <record id="paxml_map_tid_f_led" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">FPE</field>
+            <field name="work_entry_type_id" ref="l10n_se_hr_payroll.work_entry_type_f_led"/>
+        </record>
+        <record id="paxml_map_tid_tjl" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">TJL</field>
+            <field name="work_entry_type_id" ref="l10n_se_hr_payroll.work_entry_type_loa"/>
+        </record>
+        <record id="paxml_map_tid_otid" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">NÄR</field>
+            <field name="work_entry_type_id" ref="l10n_se_hr_payroll.work_entry_type_overtime"/>
+        </record>
+        <record id="paxml_map_tid_arbetstid" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">NÄR</field>
+            <field name="work_entry_type_id" ref="hr_work_entry.work_entry_type_attendance"/>
+        </record>
+        <record id="paxml_map_tid_utb" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">UTB</field>
+            <field name="work_entry_type_id" ref="hr_work_entry_contract.work_entry_type_unpaid_leave"/>
+        </record>
+        <record id="paxml_map_tid_sem" model="l10n_se.paxml.work.entry.type.map">
+            <field name="tidkod">SEM</field>
+            <field name="work_entry_type_id" ref="hr_work_entry_contract.work_entry_type_legal_leave"/>
+        </record>
+    </data>
+</odoo>

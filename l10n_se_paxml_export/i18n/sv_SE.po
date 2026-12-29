@@ -1,0 +1,1484 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* l10n_se_paxml_export
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20261101\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-29 11:18+0000\n"
+"PO-Revision-Date: 2026-12-29 11:18+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__arb
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__arb
+msgid "ARB"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ask
+msgid "ASK"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__atf
+msgid "ATF"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__atk
+msgid "ATK"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__active
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__active
+msgid "Aktiv"
+msgstr "Aktiv"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/models/paxml_mapping.p.py:0
+#: code:addons/l10n_se_paxml_export/models/paxml_mapping.py:0
+msgid ""
+"Ange antingen en tidtyp eller en frånvarotyp, inte båda (och inte ingen)."
+msgstr ""
+"Ange antingen en tidtyp eller en frånvarotyp, inte båda (och inte ingen)."
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Anställd %s saknar personnummer i 12-siffersformat."
+msgstr "Anställd %s saknar personnummer i 12-siffersformat."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__employee_ids
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__employee_ids
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_form
+msgid "Anställda"
+msgstr "Anställda"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__employee_count
+msgid "Anställda i urvalet"
+msgstr "Anställda i urvalet"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__missing_persnr_ids
+msgid "Anställda utan personnummer"
+msgstr "Anställda utan personnummer"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Anställda utan personnummer (12 siffror): %s"
+msgstr "Anställda utan personnummer (12 siffror): %s"
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_salary_rule_map_view_search
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_work_entry_type_map_view_search
+msgid "Arkiverade"
+msgstr "Arkiverade"
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_wizard_view_form
+msgid "Avbryt"
+msgstr "Avbryt"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__be1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__be1
+msgid "BE1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__be2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__be2
+msgid "BE2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__be3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__be3
+msgid "BE3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__be4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__be4
+msgid "BE4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__be5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__be5
+msgid "BE5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__bonus
+msgid "BONUS"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__bs1
+msgid "BS1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__bs2
+msgid "BS2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__bs3
+msgid "BS3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__bs4
+msgid "BS4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__bs5
+msgid "BS5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__benamning
+msgid "Benämning"
+msgstr "Benämning"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__company_id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__company_id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__company_id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__company_id
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_salary_rule_map_view_search
+msgid "Bolag"
+msgstr "Bolag"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid ""
+"Bolagets organisationsnummer saknas (Inställningar → företag → "
+"organisationsnummer)."
+msgstr ""
+"Bolagets organisationsnummer saknas (Inställningar → företag → "
+"organisationsnummer)."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__create_uid
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__create_uid
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__create_uid
+msgid "Created by"
+msgstr "Skapad av"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__create_date
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__create_date
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__create_date
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__create_date
+msgid "Created on"
+msgstr "Skapad"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__display_name
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__display_name
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__display_name
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__display_name
+msgid "Display Name"
+msgstr "Visningsnamn"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__unmapped_rule_codes
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_form
+msgid "Ej mappade lönearter"
+msgstr "Ej mappade lönearter"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/models/paxml_export.p.py:0
+#: code:addons/l10n_se_paxml_export/models/paxml_export.py:0
+msgid ""
+"Ej mappade lönearter: %s\n"
+"Ej mappade tidtyper: %s\n"
+"Ej mappade frånvarotyper: %s\n"
+"Saknar personnummer: %s"
+msgstr ""
+"Ej mappade lönearter: %s\n"
+"Ej mappade tidtyper: %s\n"
+"Ej mappade frånvarotyper: %s\n"
+"Saknar personnummer: %s"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.constraint,message:l10n_se_paxml_export.constraint_l10n_se_paxml_work_entry_type_map_leave_type_company_uniq
+msgid "En frånvarotyp kan bara mappas en gång per bolag."
+msgstr "En frånvarotyp kan bara mappas en gång per bolag."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.constraint,message:l10n_se_paxml_export.constraint_l10n_se_paxml_salary_rule_map_salary_rule_company_uniq
+msgid "En lönart kan bara mappas en gång per bolag."
+msgstr "En lönart kan bara mappas en gång per bolag."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.constraint,message:l10n_se_paxml_export.constraint_l10n_se_paxml_work_entry_type_map_work_entry_type_company_uniq
+msgid "En tidtyp kan bara mappas en gång per bolag."
+msgstr "En tidtyp kan bara mappas en gång per bolag."
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_wizard_view_form
+msgid "Exportera"
+msgstr "Exportera"
+
+#. module: l10n_se_paxml_export
+#: model:ir.actions.act_window,name:l10n_se_paxml_export.action_l10n_se_paxml_export_wizard
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.hr_payslip_run_view_form_paxml
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_wizard_view_form
+msgid "Exportera PAXml"
+msgstr "Exportera PAXml"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fac
+msgid "FAC"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__flx
+msgid "FLX"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fpe
+msgid "FPE"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr1
+msgid "FR1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr2
+msgid "FR2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr3
+msgid "FR3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr4
+msgid "FR4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr5
+msgid "FR5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr6
+msgid "FR6"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr7
+msgid "FR7"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr8
+msgid "FR8"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__fr9
+msgid "FR9"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__frx
+msgid "FRX"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_export__state__error
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_search
+msgid "Fel"
+msgstr "Fel"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__attachment_id
+msgid "Fil"
+msgstr "Fil"
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_wizard_view_form
+msgid ""
+"Filen valideras mot PAXml 2.2-XSD:n och sparas som en\n"
+"                        bilaga med sha256. Lönekörningens period används när en\n"
+"                        körning är vald."
+msgstr ""
+"Filen valideras mot PAXml 2.2-XSD:n och sparas som en\n"
+"                        bilaga med sha256. Lönekörningens period används när en\n"
+"                        körning är vald."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__filename
+msgid "Filnamn"
+msgstr "Filnamn"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__leave_type_id
+msgid "Frånvarotyp"
+msgstr "Frånvarotyp"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__leave_type_id
+msgid "Frånvarotypen (hr.leave.type) som ska skrivas som tidtrans/tidkod."
+msgstr "Frånvarotypen (hr.leave.type) som ska skrivas som tidtrans/tidkod."
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Frånvarotyper utan mappning: %s"
+msgstr "Frånvarotyper utan mappning: %s"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__förskott
+msgid "FÖRSKOTT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_search
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_salary_rule_map_view_search
+msgid "Gruppera på"
+msgstr "Gruppera på"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__hav
+msgid "HAV"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__hlg
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__hlg
+msgid "HLG"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__has_warnings
+msgid "Has Warnings"
+msgstr "Har varningar"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__id
+msgid "ID"
+msgstr "ID"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrdag_skt
+msgid "INRDAG_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrhel_fri
+msgid "INRHEL_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrhel_red
+msgid "INRHEL_RED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrhel_skt
+msgid "INRHEL_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrhlv_fri
+msgid "INRHLV_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrhlv_red
+msgid "INRHLV_RED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrhlv_skt
+msgid "INRHLV_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrnat_fri
+msgid "INRNAT_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inrnat_skt
+msgid "INRNAT_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inr_fri
+msgid "INR_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inr_red
+msgid "INR_RED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__inr_skt
+msgid "INR_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Inga anställda i urvalet."
+msgstr "Inga anställda i urvalet."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__jr1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__jr1
+msgid "JR1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__jr2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__jr2
+msgid "JR2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__jr3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__jr3
+msgid "JR3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__jr4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__jr4
+msgid "JR4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__jr5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__jr5
+msgid "JR5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__js1
+msgid "JS1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__js2
+msgid "JS2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__js3
+msgid "JS3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__js4
+msgid "JS4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__js5
+msgid "JS5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__kom
+msgid "KOM"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__kon
+msgid "KON"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_export__state__done
+msgid "Klar"
+msgstr "Klar"
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_search
+msgid "Klara"
+msgstr "Klara"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__lonkod
+msgid ""
+"Koden i lonetrans/lonkod. Värdena är PAXml 2.2:s lonekodTYPE (se "
+"static/xsd/paxml-2.2.xsd)."
+msgstr ""
+"Koden i lonetrans/lonkod. Värdena är PAXml 2.2:s lonekodTYPE (se "
+"static/xsd/paxml-2.2.xsd)."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__tidkod
+msgid ""
+"Koden i tidtrans/tidkod. Värdena är PAXml 2.2:s tidkodTYPE (se "
+"static/xsd/paxml-2.2.xsd)."
+msgstr ""
+"Koden i tidtrans/tidkod. Värdena är PAXml 2.2:s tidkodTYPE (se "
+"static/xsd/paxml-2.2.xsd)."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_export__unmapped_rule_codes
+msgid ""
+"Koder för lönearter som saknade PAXml-mappning och därför inte skrevs till "
+"filen."
+msgstr ""
+"Koder för lönearter som saknade PAXml-mappning och därför inte skrevs till "
+"filen."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt1
+msgid "LT1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt2
+msgid "LT2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt3
+msgid "LT3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt4
+msgid "LT4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt5
+msgid "LT5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt6
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt6
+msgid "LT6"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt7
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt7
+msgid "LT7"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt8
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt8
+msgid "LT8"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__lt9
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__lt9
+msgid "LT9"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_form
+msgid "Ladda ner filen"
+msgstr "Ladda ner filen"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__write_uid
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__write_uid
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__write_uid
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__write_uid
+msgid "Last Updated by"
+msgstr "Senast uppdaterad av"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__write_date
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__write_date
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__write_date
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__write_date
+msgid "Last Updated on"
+msgstr "Senast uppdaterad"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__employee_ids
+msgid "Lämna tomt för alla anställda i bolaget."
+msgstr "Lämna tomt för alla anställda i bolaget."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__salary_rule_id
+msgid "Lönart"
+msgstr "Lönart"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__salary_rule_id
+msgid "Lönarten (hr.salary.rule) som ska skrivas som PAXml-lönetransaktion."
+msgstr "Lönarten (hr.salary.rule) som ska skrivas som PAXml-lönetransaktion."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__code
+msgid "Lönartskod"
+msgstr "Lönartskod"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Lönearter utan mappning: %s"
+msgstr "Lönearter utan mappning: %s"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__payslip_run_id
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__payslip_run_id
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_search
+msgid "Lönekörning"
+msgstr "Lönekörning"
+
+#. module: l10n_se_paxml_export
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_salary_rule_map_view_search
+msgid "Lönkod"
+msgstr "Lönkod"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/models/paxml_mapping.p.py:0
+#: code:addons/l10n_se_paxml_export/models/paxml_mapping.py:0
+msgid "Lönkoden %s finns inte i PAXml 2.2:s förteckning (lonekodTYPE)."
+msgstr "Lönkoden %s finns inte i PAXml 2.2:s förteckning (lonekodTYPE)."
+
+#. module: l10n_se_paxml_export
+#: model:ir.ui.menu,name:l10n_se_paxml_export.menu_l10n_se_paxml_salary_rule_map
+msgid "Lönkoder"
+msgstr "Lönkoder"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matfrm
+msgid "MATFRM"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matfrm_fru
+msgid "MATFRM_FRU"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matfrm_lch
+msgid "MATFRM_LCH"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matfrm_mid
+msgid "MATFRM_MID"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matred
+msgid "MATRED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matred_fru
+msgid "MATRED_FRU"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matred_lch
+msgid "MATRED_LCH"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__matred_mid
+msgid "MATRED_MID"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__mer
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__mer
+msgid "MER"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__mil
+msgid "MIL"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__mildis_fri
+msgid "MILDIS_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__mildis_skt
+msgid "MILDIS_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__milel_fri
+msgid "MILEL_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__milel_skt
+msgid "MILEL_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__milftg_fri
+msgid "MILFTG_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__milftg_skt
+msgid "MILFTG_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__milpri_fri
+msgid "MILPRI_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__milpri_skt
+msgid "MILPRI_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__mil_fri
+msgid "MIL_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__mil_skt
+msgid "MIL_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__månlön
+msgid "MÅNLÖN"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv1
+msgid "NV1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv2
+msgid "NV2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv3
+msgid "NV3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv4
+msgid "NV4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv5
+msgid "NV5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv6
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv6
+msgid "NV6"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv7
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv7
+msgid "NV7"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv8
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv8
+msgid "NV8"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__nv9
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nv9
+msgid "NV9"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__nvx
+msgid "NVX"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__name
+msgid "Namn"
+msgstr "Namn"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__när
+msgid "NÄR"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ob1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ob1
+msgid "OB1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ob2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ob2
+msgid "OB2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ob3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ob3
+msgid "OB3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ob4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ob4
+msgid "OB4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ob5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ob5
+msgid "OB5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__os1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__os1
+msgid "OS1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__os2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__os2
+msgid "OS2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__os3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__os3
+msgid "OS3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__os4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__os4
+msgid "OS4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__os5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__os5
+msgid "OS5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__pap
+msgid "PAP"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.ui.menu,name:l10n_se_paxml_export.menu_l10n_se_paxml_configuration
+msgid "PAXml"
+msgstr "PAXml"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+#: model:ir.model,name:l10n_se_paxml_export.model_l10n_se_paxml_export
+msgid "PAXml export"
+msgstr "PAXml-export"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model,name:l10n_se_paxml_export.model_l10n_se_paxml_export_wizard
+msgid "PAXml export wizard"
+msgstr "PAXml-exportguide"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model,name:l10n_se_paxml_export.model_l10n_se_paxml_salary_rule_map
+msgid "PAXml salary rule mapping"
+msgstr "PAXml-lönartskoppling"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model,name:l10n_se_paxml_export.model_l10n_se_paxml_work_entry_type_map
+msgid "PAXml work entry type mapping"
+msgstr "PAXml-tidkodskoppling"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "PAXml-export"
+msgstr "PAXml-export"
+
+#. module: l10n_se_paxml_export
+#: model:ir.actions.act_window,name:l10n_se_paxml_export.action_l10n_se_paxml_export
+#: model:ir.ui.menu,name:l10n_se_paxml_export.menu_l10n_se_paxml_export
+msgid "PAXml-exporter"
+msgstr "PAXml-exporter"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/models/paxml_export.p.py:0
+#: code:addons/l10n_se_paxml_export/models/paxml_export.py:0
+msgid ""
+"PAXml-filen validerar inte mot XSD 2.2:\n"
+"%s"
+msgstr ""
+"PAXml-filen validerar inte mot XSD 2.2:\n"
+"%s"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__lonkod
+msgid "PAXml-lönkod"
+msgstr "PAXml-lönkod"
+
+#. module: l10n_se_paxml_export
+#: model:ir.actions.act_window,name:l10n_se_paxml_export.action_l10n_se_paxml_salary_rule_map
+msgid "PAXml-lönkoder"
+msgstr "PAXml-lönkoder"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__tidkod
+msgid "PAXml-tidkod"
+msgstr "PAXml-tidkod"
+
+#. module: l10n_se_paxml_export
+#: model:ir.actions.act_window,name:l10n_se_paxml_export.action_l10n_se_paxml_work_entry_type_map
+msgid "PAXml-tidkoder"
+msgstr "PAXml-tidkoder"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__pem
+msgid "PEM"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__per
+msgid "PER"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__provision
+msgid "PROVISION"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__date_from
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__date_from
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_search
+msgid "Period från"
+msgstr "Period från"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__date_to
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__date_to
+msgid "Period till"
+msgstr "Period till"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__re1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__re1
+msgid "RE1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__re2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__re2
+msgid "RE2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__re3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__re3
+msgid "RE3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__re4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__re4
+msgid "RE4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__re5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__re5
+msgid "RE5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__repext
+msgid "REPEXT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__repext_fri
+msgid "REPEXT_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__repext_skt
+msgid "REPEXT_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__repint
+msgid "REPINT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__repint_fri
+msgid "REPINT_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__repint_skt
+msgid "REPINT_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__resers
+msgid "RESERS"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sch
+msgid "SCH"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sem
+msgid "SEM"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sem_bet
+msgid "SEM_BET"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sem_för
+msgid "SEM_FÖR"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sem_obe
+msgid "SEM_OBE"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sem_spa
+msgid "SEM_SPA"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__sha256
+msgid "SHA256"
+msgstr "SHA256"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sjk
+msgid "SJK"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sjk_ers
+msgid "SJK_ERS"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sjk_kar
+msgid "SJK_KAR"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sjk_lön
+msgid "SJK_LÖN"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sjk_pen
+msgid "SJK_PEN"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ski
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ski
+msgid "SKI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__smb
+msgid "SMB"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__sve
+msgid "SVE"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__sequence
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__sequence
+msgid "Sekvens"
+msgstr "Sekvens"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__create_uid
+msgid "Skapad av"
+msgstr "Skapad av"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__state
+msgid "Status"
+msgstr "Status"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__tid
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__tid
+msgid "TID"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__timlön
+msgid "TIMLÖN"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__tjl
+msgid "TJL"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts1
+msgid "TS1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts2
+msgid "TS2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts3
+msgid "TS3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts4
+msgid "TS4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts5
+msgid "TS5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts6
+msgid "TS6"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts7
+msgid "TS7"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts8
+msgid "TS8"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ts9
+msgid "TS9"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__benamning
+msgid "Text som skrivs i lonetrans/benamning. Tom = lönartens namn."
+msgstr "Text som skrivs i lonetrans/benamning. Tom = lönartens namn."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_salary_rule_map__code
+msgid ""
+"The code of salary rules can be used as reference in computation of other "
+"rules. In that case, it is case sensitive."
+msgstr ""
+"Lönartens kod kan användas som referens i beräkningen av andra regler. I så "
+"fall är den skiftlägeskänslig."
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/models/paxml_mapping.p.py:0
+#: code:addons/l10n_se_paxml_export/models/paxml_mapping.py:0
+msgid "Tidkoden %s finns inte i PAXml 2.2:s förteckning (tidkodTYPE)."
+msgstr "Tidkoden %s finns inte i PAXml 2.2:s förteckning (tidkodTYPE)."
+
+#. module: l10n_se_paxml_export
+#: model:ir.ui.menu,name:l10n_se_paxml_export.menu_l10n_se_paxml_work_entry_type_map
+msgid "Tidkoder"
+msgstr "Tidkoder"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,help:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__work_entry_type_id
+msgid "Tidstypen (hr.work.entry.type) som ska skrivas som tidtrans/tidkod."
+msgstr "Tidstypen (hr.work.entry.type) som ska skrivas som tidtrans/tidkod."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_work_entry_type_map__work_entry_type_id
+msgid "Tidtyp"
+msgstr "Tidtyp"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Tidtyper utan mappning: %s"
+msgstr "Tidtyper utan mappning: %s"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__utb
+msgid "UTB"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utlägg
+msgid "UTLÄGG"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrdag_skt
+msgid "UTRDAG_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrfrm
+msgid "UTRFRM"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrfrm_fru
+msgid "UTRFRM_FRU"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrfrm_lch
+msgid "UTRFRM_LCH"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrfrm_mid
+msgid "UTRFRM_MID"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrhel_fri
+msgid "UTRHEL_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrhel_red
+msgid "UTRHEL_RED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrhel_skt
+msgid "UTRHEL_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrhlv_fri
+msgid "UTRHLV_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrhlv_red
+msgid "UTRHLV_RED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrhlv_skt
+msgid "UTRHLV_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrnat_fri
+msgid "UTRNAT_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrnat_skt
+msgid "UTRNAT_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrred
+msgid "UTRRED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrred_fru
+msgid "UTRRED_FRU"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrred_lch
+msgid "UTRRED_LCH"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utrred_mid
+msgid "UTRRED_MID"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utr_fri
+msgid "UTR_FRI"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utr_red
+msgid "UTR_RED"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__utr_skt
+msgid "UTR_SKT"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_export__state__draft
+msgid "Utkast"
+msgstr "Utkast"
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__vab
+msgid "VAB"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export__warning_text
+#: model:ir.model.fields,field_description:l10n_se_paxml_export.field_l10n_se_paxml_export_wizard__warning_text
+#: model_terms:ir.ui.view,arch_db:l10n_se_paxml_export.l10n_se_paxml_export_view_form
+msgid "Varningar"
+msgstr "Varningar"
+
+#. module: l10n_se_paxml_export
+#. odoo-python
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.p.py:0
+#: code:addons/l10n_se_paxml_export/wizard/paxml_export_wizard.py:0
+msgid "Välj bolag."
+msgstr "Välj bolag."
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ök1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ök1
+msgid "ÖK1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ök2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ök2
+msgid "ÖK2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ök3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ök3
+msgid "ÖK3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ök4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ök4
+msgid "ÖK4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__ök5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__ök5
+msgid "ÖK5"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__öt1
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__öt1
+msgid "ÖT1"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__öt2
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__öt2
+msgid "ÖT2"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__öt3
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__öt3
+msgid "ÖT3"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__öt4
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__öt4
+msgid "ÖT4"
+msgstr ""
+
+#. module: l10n_se_paxml_export
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_salary_rule_map__lonkod__öt5
+#: model:ir.model.fields.selection,name:l10n_se_paxml_export.selection__l10n_se_paxml_work_entry_type_map__tidkod__öt5
+msgid "ÖT5"
+msgstr ""
