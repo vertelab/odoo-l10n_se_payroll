@@ -287,9 +287,9 @@ class HrPayslip(models.Model):
         * ``hr.benefit`` (hr_contract_compben) with
           name/description/monthly_value
 
-        Both are auto_install and they collide on the same concept. The
-        demo cannot know which one won, so ask the registry and write the
-        field names that model actually has.
+        Both are auto_install, they collide on the same concept, and the
+        demo cannot know which one won. Ask the registry instead of
+        assuming, and write the field names that model actually has.
         """
         wanted = data.get('benefits') or []
         if not wanted:
